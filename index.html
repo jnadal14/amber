@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amber &mdash; Listening Bar · Gastown, Vancouver</title>
+  <meta name="description" content="Amber is a soulful vinyl listening bar in Gastown, Vancouver. Warm analogue sound, custom speakers, exceptional cocktails and sharing plates." />
+
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+  <meta property="og:title" content="Amber — Listening Bar, Gastown Vancouver" />
+  <meta property="og:description" content="Sound, taste & soul. A soulful vinyl listening bar in Gastown, Vancouver." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" aria-label="Amber home">
+      <img src="img/amber-logo-white.svg" alt="Amber" class="nav__logo" />
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#concept">Concept</a>
+      <a href="#menu">Food &amp; Drink</a>
+      <a href="#experience">Experience</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="#visit" class="nav__cta">Reserve</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#concept">Concept</a>
+    <a href="#menu">Food &amp; Drink</a>
+    <a href="#experience">Experience</a>
+    <a href="#visit">Visit</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__glow"></div>
+    <div class="hero__grille" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Gastown · Vancouver</p>
+      <img src="img/amber-logo-white.svg" alt="Amber" class="hero__wordmark" />
+      <p class="hero__tagline">Sound, taste &amp; soul.</p>
+      <p class="hero__sub">A soulful vinyl listening bar where warm analogue sound, eclectic
+        design, and human connection come together.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--solid">Explore the Menu</a>
+        <a href="#concept" class="btn btn--ghost">The Concept</a>
+      </div>
+      <p class="hero__status"><span class="dot"></span> Opening soon · 99 Powell Street</p>
+    </div>
+  </section>
+
+  <!-- ===== CONCEPT ===== -->
+  <section class="concept section" id="concept">
+    <div class="section__head">
+      <span class="kicker">The Concept</span>
+      <h2 class="display">Slow down. <em>Listen.</em></h2>
+    </div>
+    <div class="concept__body">
+      <p class="concept__lead">Surrounded by beautifully curated vintage audio gear and bathed in a
+        soft amber glow, guests are invited to slow down, savour exceptional cocktails and sharing
+        plates, and immerse themselves in a space that feels worldly, artistic, and timelessly grounded.</p>
+      <ul class="attributes">
+        <li>Curated</li>
+        <li>Warm</li>
+        <li>Analogue</li>
+        <li>Worldly</li>
+        <li>Sophisticated</li>
+        <li>Artistic</li>
+        <li>Old&nbsp;School</li>
+        <li>Eclectic</li>
+        <li>Grounded</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE / SERVICES ===== -->
+  <section class="experience section" id="experience">
+    <div class="section__head">
+      <span class="kicker">The Experience</span>
+      <h2 class="display">More than a bar.</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <span class="card__num">01</span>
+        <h3>Hi-Fi Listening</h3>
+        <p>Custom speakers placed throughout the room deliver a warm, analogue sound built for
+          records front to back. Sit close, sip slow, and hear music the way it was meant to be heard.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">02</span>
+        <h3>Kitchen &amp; Bar</h3>
+        <p>A seasonal menu of sharing plates, raw &amp; chilled seafood, and dry-aged steaks, paired
+          with house cocktails built around fresh, local ingredients.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">03</span>
+        <h3>Music Programming</h3>
+        <p>Guest selectors, vinyl sessions, and live moments are on the way. We're building the
+          calendar &mdash; details and bookings will land here soon.</p>
+        <span class="card__tag">Coming soon</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="section__head">
+      <span class="kicker">Food &amp; Drink</span>
+      <h2 class="display">The Menu</h2>
+      <p class="section__note">A snapshot of our launch menu. Items rotate with the season and the market.</p>
+    </div>
+
+    <div class="menu__tabs" role="tablist" aria-label="Menu sections">
+      <button class="tab is-active" role="tab" aria-selected="true" data-tab="food">Food</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="drinks">Drinks</button>
+    </div>
+
+    <!-- FOOD -->
+    <div class="menu__panel is-active" id="panel-food" role="tabpanel">
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Brunch</h3><span class="menu-group__time">10:00am &ndash; 2:00pm</span>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Chia Yogurt Parfait</span><span class="item__price">9</span></div><p class="item__desc">Coconut yogurt, macerated strawberries &amp; rhubarb, toasted granola, mint</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Pain Perdu</span><span class="item__price">17</span></div><p class="item__desc">Poached apricots, crème fraîche</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Oyster Mushroom Waffle</span><span class="item__price">19</span></div><p class="item__desc">Miso butter, hot honey-bourbon glaze, pickled green strawberries</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Endswell Salad</span><span class="item__price">18</span></div><p class="item__desc">Farm vegetables, honey-lemon vinaigrette</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Avocado &amp; Crab Toast</span><span class="item__price">22</span></div><p class="item__desc">Griddled tall shadow sourdough, shaved asparagus, Meyer lemon aioli, espelette, micro herbs</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Amber Breakfast</span><span class="item__price">21</span></div><p class="item__desc">Two eggs any style, house sausage / bacon / avocado, tall shadow sourdough, home fries, baked beans</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Omelette</span><span class="item__price">22</span></div><p class="item__desc">Blue cheese, fresh peas &amp; pea tendrils, served with home fries &amp; greens</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Steelhead Hash</span><span class="item__price">23</span></div><p class="item__desc">Smoked local steelhead, crispy potatoes, spring onions, soft herbs, roe, whipped crème fraîche, poached egg</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Rockefeller Eggs Benny</span><span class="item__price">26</span></div><p class="item__desc">Butter-braised kale, bacon, fried oyster, béarnaise, english muffin, home fries &amp; salad</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Foraged Mushroom Eggs Benny</span><span class="item__price">26</span></div><p class="item__desc">Morel &amp; oyster mushrooms, hollandaise, english muffin, home fries &amp; salad</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Beef Tartare Eggs Benny</span><span class="item__price">31</span></div><p class="item__desc">Hand-cut beef, green garlic hollandaise, english muffin, pickled garlic scapes, home fries &amp; salad</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Brunch Burger</span><span class="item__price">28</span></div><p class="item__desc">7oz house patty, bacon, fried egg, taleggio, huitlacoche aioli, sherry caramelized onions, bap, served with home fries or salad</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Brunch Sides</h3><span class="menu-group__time">10:00am &ndash; 2:00pm</span>
+        </div>
+        <ul class="items items--compact">
+          <li class="item"><div class="item__top"><span class="item__name">Two Eggs</span><span class="item__price">4</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Thick Cut Bacon</span><span class="item__price">5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Chicken Sausage</span><span class="item__price">4.5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Half Avocado</span><span class="item__price">3.5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Toasted Tall Shadow Sourdough</span><span class="item__price">3.5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Side Beans</span><span class="item__price">5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Side Home Fries</span><span class="item__price">5</span></div></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Raw &amp; Chilled</h3><span class="menu-group__time">10:00am &ndash; Late</span>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Oyster Service</span><span class="item__price">MP</span></div><p class="item__desc">House mignonette, cucumber &amp; thai basil granita</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Marinated Chilled Mussels</span><span class="item__price">16</span></div><p class="item__desc">½ lb, smoked tomato water, yuzu, shiso</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Rotating Crudo</span><span class="item__price">MP</span></div><p class="item__desc">Ask your server</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Poached Spot Prawns</span><span class="item__price">MP</span></div><p class="item__desc">Chilled, green goddess aioli, lemon</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Dungeness Crab &mdash; Half or Whole</span><span class="item__price">MP</span></div><p class="item__desc">Ramp &amp; lemon beurre monté</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Seafood Tower</span><span class="item__price">MP</span></div><p class="item__desc">½ lb mussels, 12 oysters, quarter dungeness crab, poached spot prawns</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Happy Hour</h3><span class="menu-group__time">2:00pm &ndash; 5:00pm</span>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Oysters</span><span class="item__price">2/pc</span></div><p class="item__desc">Rotating, house mignonette, cucumber &amp; thai basil granita</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">House Salt &amp; Vinegar Chips</span><span class="item__price">4</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Hand-cut Fries</span><span class="item__price">7</span></div><p class="item__desc">Sub Old Bay fries +1</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Endswell Salad</span><span class="item__price">11</span></div><p class="item__desc">Farm vegetables, honey-lemon vinaigrette</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Fava &amp; Asparagus Gazpacho</span><span class="item__price">12</span></div><p class="item__desc">Whipped feta, pangrattato</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">&ldquo;Chicken Fried&rdquo; Spot Prawns</span><span class="item__price">22</span></div><p class="item__desc">Meyer lemon aioli</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Beef Tartare</span><span class="item__price">21</span></div><p class="item__desc">Classic garnishes, compressed turnips, pickled garlic scapes, pecorino romano, salt &amp; vinegar chips</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Steamed Mussels</span><span class="item__price">16</span></div><p class="item__desc">½ lb, spring garlic &amp; coconut broth, served with focaccia</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Amber Burger</span><span class="item__price">23</span></div><p class="item__desc">Dry-aged house-ground beef, taleggio, huitlacoche aioli, sherry caramelized onions, bap, served with hand-cut fries</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Dinner &middot; Small Plates</h3><span class="menu-group__time">5:00pm &ndash; 10:00pm</span>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Endswell Salad</span><span class="item__price">18</span></div><p class="item__desc">Farm vegetables, honey-lemon vinaigrette</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Radicchio &amp; Trevisano Mille-feuille</span><span class="item__price">18</span></div><p class="item__desc">Variations of bitter lettuces, anchovy cream, lemon, golden raisin agrodolce, breadcrumbs</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Fava &amp; Asparagus Gazpacho</span><span class="item__price">13</span></div><p class="item__desc">Whipped feta, pangrattato</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">&ldquo;Chicken Fried&rdquo; Spot Prawns</span><span class="item__price">23</span></div><p class="item__desc">Meyer lemon aioli</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Beef Tartare</span><span class="item__price">24</span></div><p class="item__desc">Classic garnishes, compressed turnips, pickled garlic scapes, pecorino romano, salt &amp; vinegar chips</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Roasted Bone Marrow</span><span class="item__price">22</span></div><p class="item__desc">Tall shadow sourdough, strawberry-balsamic jam, pickled mustard seeds, horseradish</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Amber Charcuterie</span><span class="item__price">38</span></div><p class="item__desc">Mortadella, lomo, sopressa, taleggio, pecorino, pickles, ferments, preserves, beef fat crostini</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Dinner &middot; Large Plates</h3><span class="menu-group__time">5:00pm &ndash; 10:00pm</span>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Steamed Mussels</span><span class="item__price">25</span></div><p class="item__desc">Spring garlic &amp; coconut broth, served with focaccia</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Ricotta Gnudi</span><span class="item__price">29</span></div><p class="item__desc">Corn cream, bacon, morels, pecorino romano</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Sablefish</span><span class="item__price">37</span></div><p class="item__desc">Pea velouté, charred scallions, foraged morels, pickled sea asparagus</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Duck Breast</span><span class="item__price">38</span></div><p class="item__desc">Smoked cherry jus, tokyo turnip, charred spring onions, white sesame cracker, yuzu</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">The Amber Burger</span><span class="item__price">25</span></div><p class="item__desc">Dry-aged house-ground beef, taleggio, huitlacoche aioli, sherry caramelized onions, served with hand-cut fries or house salad &nbsp;·&nbsp; add thick cut bacon +3</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">8oz Tenderloin</span><span class="item__price">56</span></div><p class="item__desc">Au poivre or fermented chimichurri, served with hand-cut fries</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">12oz Dry-Aged Striploin</span><span class="item__price">79</span></div><p class="item__desc">Au poivre or fermented chimichurri, served with hand-cut fries</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Dry-Aged Tomahawk</span><span class="item__price">265</span></div><p class="item__desc">Au poivre or fermented chimichurri, served with hand-cut fries &amp; a side of choice</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Sides</h3>
+        </div>
+        <ul class="items items--compact">
+          <li class="item"><div class="item__top"><span class="item__name">House Salt &amp; Vinegar Chips</span><span class="item__price">5</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Warm Focaccia &amp; Ramp Butter</span><span class="item__price">8</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Hand-cut Fries</span><span class="item__price">9</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Small Endswell Salad</span><span class="item__price">13</span></div></li>
+          <li class="item"><div class="item__top"><span class="item__name">Crispy Sunchokes</span><span class="item__price">13</span></div><p class="item__desc">Fontina, lemon zest, chives</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Dessert</h3>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Lemon Posset</span><span class="item__price">12</span></div><p class="item__desc">Ultra-simple set cream, macerated local berries, shortbread crumble</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Dark Chocolate Budino</span><span class="item__price">12</span></div><p class="item__desc">Rich chocolate pudding, flaked sea salt, olive oil drizzle, seabuckthorn gel, toasted hazelnuts, whipped crème fraîche</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Churros</span><span class="item__price">12</span></div><p class="item__desc">Horchata ice cream</p></li>
+        </ul>
+      </div>
+
+      <p class="menu__foot">Late service (10:00pm &ndash; late) features our raw &amp; chilled selection and rotating oysters. &nbsp;MP = market price.</p>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu__panel" id="panel-drinks" role="tabpanel" hidden>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>House Cocktails &middot; Brunch</h3>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Lemon Pie <span class="item__oz">2oz</span></span><span class="item__price">18</span></div><p class="item__desc">Grey Goose Citrus, Licor 43, fresh lemon juice, organic lemon syrup, house-made condensed milk</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Strawberry Shake <span class="item__oz">2oz</span></span><span class="item__price">18</span></div><p class="item__desc">Strawberry jam, organic strawberry syrup, Bacardi Spiced, cream cheese, house-made condensed milk</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Pandan <span class="item__oz">2oz</span></span><span class="item__price">18</span></div><p class="item__desc">Coconut water, matcha infused with Bacardi, fresh pandan leaf, light soda</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>Happy Hour Cocktails</h3>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Classic Margarita <span class="item__oz">2oz</span></span><span class="item__price">14</span></div><p class="item__desc">Cazadores Blanco, Cointreau, pressed lime juice</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Negroni <span class="item__oz">3oz</span></span><span class="item__price">14</span></div><p class="item__desc">Bombay Sapphire, Campari &amp; Cinzano</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Canadian Old Fashioned <span class="item__oz">2oz</span></span><span class="item__price">14</span></div><p class="item__desc">Canadian whiskey, demerara syrup &amp; Angostura bitters</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Aperol Spritz <span class="item__oz">4oz</span></span><span class="item__price">15</span></div><p class="item__desc">Aperol, Freixenet Extra Dry &amp; club soda</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Bellini Spritz <span class="item__oz">4oz</span></span><span class="item__price">16</span></div><p class="item__desc">Peach liqueur, Earl Grey tea, Freixenet Extra Dry &amp; club soda</p></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-group__head">
+          <h3>House Cocktails &middot; Dinner</h3>
+        </div>
+        <ul class="items">
+          <li class="item"><div class="item__top"><span class="item__name">Honolulu <span class="item__oz">2oz</span></span><span class="item__price">23</span></div><p class="item__desc">House-made tepache, fresh pineapple juice, Bruxo No.2 Mezcal &amp; Cazadores Blanco</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Barbados <span class="item__oz">2oz</span></span><span class="item__price">22</span></div><p class="item__desc">House grapefruit cordial, Patrón Silver, Tanqueray Sevilla, fresh lemon juice</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Amber Martini <span class="item__oz">2oz</span></span><span class="item__price">22</span></div><p class="item__desc">Grey Goose Le Citron, The Botanist Gin, Noilly Prat, Limoncello, Sauvignon Blanc saline solution</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Pepi <span class="item__oz">3oz</span></span><span class="item__price">24</span></div><p class="item__desc">Hendrick's, cucumber juice, jalapeño syrup, Ancho Reyes, celery juice, topped with jalapeño wine, garnished with an oyster</p></li>
+          <li class="item"><div class="item__top"><span class="item__name">Mami's Caesar <span class="item__oz">2oz</span></span><span class="item__price">21</span></div><p class="item__desc">Smoked tomato water, Cazadores Blanco, chipotle Cholula, pressed lime juice, celery, pickled tomato cherry</p></li>
+        </ul>
+      </div>
+
+      <p class="menu__foot">A full list of wine, beer and zero-proof options is available in-house.</p>
+    </div>
+  </section>
+
+  <!-- ===== VISIT ===== -->
+  <section class="visit section" id="visit">
+    <div class="visit__grid">
+      <div class="visit__col">
+        <span class="kicker">Visit</span>
+        <h2 class="display">Find us in Gastown.</h2>
+        <address class="visit__address">
+          99 Powell Street<br />
+          Gastown, Vancouver, BC
+        </address>
+        <p class="visit__hours-label">Service</p>
+        <ul class="hours">
+          <li><span>Brunch</span><span>10:00am &ndash; 2:00pm</span></li>
+          <li><span>Happy Hour</span><span>2:00pm &ndash; 5:00pm</span></li>
+          <li><span>Dinner</span><span>5:00pm &ndash; 10:00pm</span></li>
+          <li><span>Late</span><span>10:00pm &ndash; Late</span></li>
+        </ul>
+        <p class="visit__note">Opening next week. Reservations and walk-ins welcome at launch.</p>
+      </div>
+      <div class="visit__col visit__col--form">
+        <div class="signup">
+          <h3>Stay in the loop.</h3>
+          <p>Be first to hear about our opening night, music programming, and special events.</p>
+          <form class="signup__form" id="signupForm">
+            <input type="email" name="email" placeholder="Email address" required aria-label="Email address" />
+            <button type="submit" class="btn btn--solid">Sign Up</button>
+          </form>
+          <p class="signup__thanks" id="signupThanks" hidden>Thank you &mdash; you're on the list.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <img src="img/amber-a-rev.png" alt="" class="footer__mark" aria-hidden="true" />
+    <div class="footer__inner">
+      <img src="img/amber-logo-white.svg" alt="Amber" class="footer__logo" />
+      <p class="footer__tag">Sound, taste &amp; soul.</p>
+      <p class="footer__meta">99 Powell Street · Gastown, Vancouver &nbsp;·&nbsp; <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="footer__copy">&copy; <span id="year"></span> Amber Listening Bar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
